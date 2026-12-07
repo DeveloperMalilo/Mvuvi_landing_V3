@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MvuviApp – Samaki Kiganjani | by ROOTGIS</title>
+<meta name="description" content="Satellite-powered fishing information, marine weather, GPS navigation and digital catch records for fishing communities.">
+<meta name="theme-color" content="#041e33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MvuviApp – Samaki Kiganjani | by ROOTGIS">
+<meta property="og:description" content="Satellite-powered fishing information, marine weather, GPS navigation and digital catch records for fishing communities.">
+<link rel="icon" href="assets/logo-mvuvi.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="#top"><img src="assets/logo-mvuvi.png" width="40" height="40" alt=""><span>Mvuvi<b>App</b></span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i><i></i></button>
+    <nav id="nav" aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#how-it-works">How It Works</a></li><li><a href="#safety">Safety</a></li><li><a href="#download">Download</a></li></ul><a class="btn btn-primary btn-sm" href="#download">Download the App</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-label="MvuviApp highlights">
+    <!-- Background: still sea photo (CSS, shows instantly and stays as fallback) + ocean video fading in on top.
+         No src here on purpose: script.js sets ONLY the desktop OR the mobile file, so the other is never downloaded. -->
+    <div class="slides" aria-hidden="true">
+      <video class="bg-video" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback tabindex="-1"
+             data-src-desktop="assets/ocean-1080.mp4"
+             data-src-mobile="assets/ocean-720.mp4"></video>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>MvuviApp <i class="sr">–</i> <span>Samaki Kiganjani</span></h1>
+        <p class="tagline"><span class="phrase is-active">Smarter Fishing.</span> <span class="phrase">Safer Journeys.</span> <span class="phrase">Better Opportunities.</span></p>
+        <div class="rotor" aria-hidden="true"><i class="is-active"></i><i></i><i></i></div>
+        <p class="hero-lede">Discover a smarter way to fish with satellite-powered fishing information, marine weather updates, GPS navigation and digital catch records.</p>
+       <!-- <p>MvuviApp brings useful ocean information closer to fishing communities, helping fishers make informed decisions before and during their fishing trips.</p>    -->
+        <div class="actions">
+          <a class="btn btn-primary" href="#download">Download the App</a>
+          <a class="btn btn-ghost" href="#how-it-works">Explore How It Works</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="phone"><div class="phone-screen swap"><img class="is-active" src="assets/screen-map.webp" width="780" height="1662" alt="" fetchpriority="high"><img class="" src="assets/screen-weather.webp" width="780" height="1662" alt=""><img class="" src="assets/screen-saved.webp" width="780" height="1662" alt=""></div></div>
+        <div class="fisher"><picture><source srcset="assets/fisherman.webp" type="image/webp"><img src="assets/fisherman.png" width="960" height="1009" alt="" decoding="async" fetchpriority="high"></picture></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="head reveal">
+        <h2 id="about-title">Useful ocean information, in the palm of your hand</h2>
+        <p>MvuviApp – Samaki Kiganjani is a mobile application developed by ROOTGIS for small-scale fishing communities, starting with the coastal landing shores of Tanga City.</p>
+      </div>
+      <ul class="problems">
+        <li class="reveal">
+          <strong>Long searches burn fuel</strong><p>In a baseline study of 120 fishing trips in Tanga City, boats spent 3.8 hours on average searching for fish, and fuel made up 65% of trip costs.</p><a href="#fishing-zones">See fishing zones →</a>
+        </li>
+        <li class="reveal">
+          <strong>Conditions are hard to know</strong><p>Fishers lacked local forecasts for wind, swell and visibility before leaving shore, and clear emergency alert steps.</p><a href="#marine-weather">See marine weather →</a>
+        </li>
+        <li class="reveal">
+          <strong>Records live only in memory</strong><p>Catch locations and species history were rarely written down, so useful knowledge was easy to lose.</p><a href="#catch-records">See catch records →</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div id="how-it-works">
+    <div class="container head how-head reveal">
+      <h2>How it works</h2>
+      <p>Five simple guides to help you get started.</p>
+      <nav aria-label="Guides"><ul class="guide-nav"><li><a href="#fishing-zones"><span>01</span>Fishing zones</a></li><li><a href="#marine-weather"><span>02</span>Marine weather</a></li><li><a href="#gps-navigation"><span>03</span>GPS and maps</a></li><li><a href="#catch-records"><span>04</span>Catch records</a></li><li><a href="#safety"><span>05</span>Safety</a></li></ul></nav>
+    </div>
+
+    <section class="tutorial" id="fishing-zones" aria-labelledby="fishing-zones-title">
+      <div class="container split">
+        <div class="copy reveal">
+          <p class="step-no"><span>01</span></p>
+          <h3 id="fishing-zones-title">Find Promising Fishing Areas</h3>
+          <p class="lead">Know where to focus your fishing efforts.</p>
+          <p>MvuviApp uses satellite-derived ocean information to identify Potential Fishing Zones (PFZs). Explore colour-coded fishing areas on an interactive map and use the information to make better fishing decisions.</p>
+          <h4>How it works</h4>
+          <ol class="steps"><li>Open the fishing map.</li><li>Explore available Potential Fishing Zones.</li><li>Identify promising fishing areas.</li><li>Use the map to guide your fishing plans.</li></ol>
+          <p class="note">A fishing zone is guidance from satellite data. It does not guarantee a catch.</p>
+        </div>
+        <figure class="visual reveal">
+          <div class="stage"><div class="phone"><div class="phone-screen"><img src="assets/screen-map.webp" width="780" height="1662" alt="MvuviApp map screen showing a Potential Fishing Zone marked High Productivity, with saved spots inside it" loading="lazy" decoding="async"></div></div><span class="chip">Potential Fishing Zone</span></div>
+        </figure>
+      </div>
+    </section>
+    <section class="tutorial tint" id="marine-weather" aria-labelledby="marine-weather-title">
+      <div class="container split flip">
+        <div class="copy reveal">
+          <p class="step-no"><span>02</span></p>
+          <h3 id="marine-weather-title">Understand Marine Conditions</h3>
+          <p class="lead">Prepare before heading out to sea.</p>
+          <p>Access marine weather information to understand the conditions around your fishing area. MvuviApp provides information about wind speed, wind gusts, wave conditions, visibility and lunar cycles.</p>
+          <h4>How it works</h4>
+          <ol class="steps"><li>Open the marine weather section.</li><li>Review the available weather information.</li><li>Check wind and sea conditions.</li><li>Use the information to plan your journey safely.</li></ol>
+          <p class="note">Check when the information was last updated before you rely on it.</p>
+        </div>
+        <figure class="visual reveal">
+          <div class="stage"><div class="phone"><div class="phone-screen"><img src="assets/screen-weather.webp" width="780" height="1662" alt="MvuviApp Coastal Conditions screen showing moon phase, wind speed and direction, visibility, wave height and tide" loading="lazy" decoding="async"></div></div><span class="chip">Wind, waves and visibility</span></div>
+        </figure>
+      </div>
+    </section>
+    <section class="tutorial" id="gps-navigation" aria-labelledby="gps-navigation-title">
+      <div class="container split">
+        <div class="copy reveal">
+          <p class="step-no"><span>03</span></p>
+          <h3 id="gps-navigation-title">Navigate with Confidence</h3>
+          <p class="lead">Know your location and explore with direction.</p>
+          <p>Use GPS positioning and interactive maps to understand your current location and navigate towards identified fishing areas.</p>
+          <h4>How it works</h4>
+          <ol class="steps"><li>Open the interactive map.</li><li>Allow location access on your device.</li><li>View your current GPS position.</li><li>Explore fishing-zone locations on the map.</li></ol>
+        </div>
+        <figure class="visual reveal">
+          <div class="stage"><div class="phone"><div class="phone-screen"><img src="assets/screen-map.webp" width="780" height="1662" alt="MvuviApp map screen showing GPS coordinates at the top and named locations on the map" loading="lazy" decoding="async"></div></div><span class="chip">Your GPS position</span></div>
+        </figure>
+      </div>
+    </section>
+    <section class="tutorial tint" id="catch-records" aria-labelledby="catch-records-title">
+      <div class="container split flip">
+        <div class="copy reveal">
+          <p class="step-no"><span>04</span></p>
+          <h3 id="catch-records-title">Keep Your Catch Records</h3>
+          <p class="lead">Save what you learn at sea, even without a network.</p>
+          <p>Record where you caught fish, how deep the water was and what kind of place it is. MvuviApp saves your records on your phone when you are offline, and syncs them privately when you are back in network coverage.</p>
+          <h4>How it works</h4>
+          <ol class="steps"><li>Tap <strong>Mark Catch</strong> or <strong>Save Spot</strong> on the map.</li><li>Add the details of the catch location, such as depth and species.</li><li>Find your places again under <strong>Saved</strong>.</li><li>Reconnect to the network when you can, so your records sync.</li></ol>
+          <p class="note">Your secret fishing spots are stored privately for your own account.</p>
+        </div>
+        <figure class="visual reveal">
+          <div class="stage"><div class="phone"><div class="phone-screen"><img src="assets/screen-saved.webp" width="780" height="1662" alt="MvuviApp Saved Spots screen listing catch locations with coordinates, tags and depth" loading="lazy" decoding="async"></div></div><span class="chip">Works offline</span></div>
+        </figure>
+      </div>
+    </section>
+    <section class="tutorial" id="safety" aria-labelledby="safety-title">
+      <div class="container split">
+        <div class="copy reveal">
+          <p class="step-no"><span>05</span></p>
+          <h3 id="safety-title">Make Safety a Priority</h3>
+          <p class="lead">Stay informed. Be prepared.</p>
+          <p>Access important maritime safety information and emergency contact details directly through MvuviApp. Stay informed about marine conditions and know where to seek assistance when emergencies arise.</p>
+          <h4>How it works</h4>
+          <ol class="steps"><li>Open the safety section.</li><li>Review important maritime safety information.</li><li>Access the TASAC emergency contact.</li><li>Follow appropriate emergency reporting procedures.</li></ol>
+          <a class="helpline" href="tel:0800110107"><small>TASAC Emergency Helpline · toll free</small><strong>0800 110 107</strong></a><p class="note">A phone call needs mobile network coverage. Always carry your safety equipment and tell someone on shore your plans.</p>
+        </div>
+        <figure class="visual reveal">
+          <div class="stage"><div class="phone"><div class="phone-screen"><img src="assets/screen-alerts.webp" width="780" height="1662" alt="MvuviApp Alerts screen listing sample critical warnings and advisories" loading="lazy" decoding="async"></div></div><span class="chip">Marine alerts</span></div>
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <section class="cta" id="download" aria-labelledby="cta-title">
+    <div class="container cta-grid">
+      <div class="reveal">
+        <h2 id="cta-title">Your Fishing Journey Starts Here</h2>
+        <p class="lead">Experience a smarter approach to fishing with MvuviApp – Samaki Kiganjani.</p>
+        <p>Get access to satellite fishing information, marine weather updates, navigation tools and digital catch records in one mobile application.</p>
+        <p class="today">Download MvuviApp Today.</p>
+        <div class="stores">
+  <span class="store" data-store="googlePlay"><small data-ready="Get it on">Link coming soon</small><strong>Google Play</strong></span>
+  <span class="store" data-store="appStore"><small data-ready="Download on the">Link coming soon</small><strong>Apple App Store</strong></span>
+</div>
+        <p class="small">Available on Android and iOS.</p>
+      </div>
+      <div class="cta-visual reveal"><div class="phone"><div class="phone-screen"><img src="assets/screen-welcome.webp" width="780" height="1662" alt="MvuviApp welcome screen with phone login, account creation and guest offline map options" loading="lazy" decoding="async"></div></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot">
+    <div>
+      <span class="rootgis"><img src="assets/logo-rootgis.png" alt="ROOTGIS" loading="lazy"></span>
+      <p><strong>MvuviApp – Samaki Kiganjani</strong><br>Satellite fishing information, marine weather, GPS maps and digital catch records for fishing communities.</p>
+    </div>
+    <nav aria-label="Footer"><h2>Explore</h2><ul><li><a href="#about">About</a></li><li><a href="#how-it-works">How It Works</a></li><li><a href="#safety">Safety</a></li><li><a href="#download">Download</a></li><li><a href="#top">Back to top</a></li></ul></nav>
+    <div><h2>Contact</h2><p>ROOTGIS: Youths, Innovation and Sustainability<br>Project area: Tanga City, Tanzania</p><p>Emergency at sea (TASAC):<br><a href="tel:0800110107">0800 110 107</a></p></div>
+    <div><h2>Get the app</h2><div class="stores">
+  <span class="store" data-store="googlePlay"><small data-ready="Get it on">Link coming soon</small><strong>Google Play</strong></span>
+  <span class="store" data-store="appStore"><small data-ready="Download on the">Link coming soon</small><strong>Apple App Store</strong></span>
+</div></div>
+  </div>
+  <div class="container legal"><p>© <span id="year">2026</span> ROOTGIS. All rights reserved.</p></div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
